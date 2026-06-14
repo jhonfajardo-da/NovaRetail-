@@ -179,4 +179,4 @@ Analista de Datos Junior
 
 📧 [rofajhon@gmail.com](mailto:rofajhon@gmail.com)
 
-🔗 LinkedIn: *([Agregar enlace a tu perfil](https://www.linkedin.com/in/jhon-fajardo-ingeniero-de-sistemas-data-analyst/))*
+🔗 LinkedIn: *(https://www.linkedin.com/in/jhon-fajardo-ingeniero-de-sistemas-data-analyst/)*
